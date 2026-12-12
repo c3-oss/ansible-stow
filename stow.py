@@ -31,7 +31,6 @@ import re
 
 from ansible.module_utils.basic import AnsibleModule
 
-
 STOW_CONFLICTS_MESSAGE_REGEX_BY_VERSION = {
     '2.3.1': r'^\* existing target is neither a link nor a directory: (?P<link_path>.+)$',
     # pylint: disable-next=line-too-long
