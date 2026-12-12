@@ -32,8 +32,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/caian-org/ansible-stow"
-Repository = "https://github.com/caian-org/ansible-stow"
+Homepage = "https://github.com/c3-oss/ansible-stow"
+Repository = "https://github.com/c3-oss/ansible-stow"
 
 [tool.poe.tasks]
 "fix:style"      = "black -l 120 -S stow.py"

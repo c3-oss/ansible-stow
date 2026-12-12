@@ -9,11 +9,11 @@ An Ansible module that interacts with [GNU Stow][stow] packages.
 
 [stow]: https://www.gnu.org/software/stow
 
-[workflows-shield]: https://img.shields.io/github/actions/workflow/status/caian-org/ansible-stow/tests.yml?branch=master&label=tests&logo=github&style=for-the-badge
-[workflows-url]: https://github.com/caian-org/ansible-stow/actions/workflows/tests.yml
+[workflows-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/ansible-stow/tests.yml?branch=master&label=tests&logo=github&style=for-the-badge
+[workflows-url]: https://github.com/c3-oss/ansible-stow/actions/workflows/tests.yml
 
-[tag-shield]: https://img.shields.io/github/tag/caian-org/ansible-stow.svg?logo=git&logoColor=FFF&style=for-the-badge
-[tag-url]: https://github.com/caian-org/ansible-stow/releases
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/ansible-stow.svg?logo=git&logoColor=FFF&style=for-the-badge
+[tag-url]: https://github.com/c3-oss/ansible-stow/releases
 
 
 ## Table of Contents
@@ -61,7 +61,7 @@ Download the module and move it into your global Ansible library or into the
 library directory alongside your top-level playbook. E.g.:
 
 ```sh
-$ wget https://raw.githubusercontent.com/caian-org/ansible-stow/v1.2.1/stow.py
+$ wget https://raw.githubusercontent.com/c3-oss/ansible-stow/v1.2.1/stow.py
 $ (sudo) mv stow.py /usr/share/ansible
 ```
 
@@ -194,4 +194,4 @@ you like with this project! [`^C ^V`][kopimi]
 
 [kopimi]: https://kopimi.com
 
-[ansible-stow-legacy]: https://github.com/caian-org/ansible-stow/tree/v0.1.3
+[ansible-stow-legacy]: https://github.com/c3-oss/ansible-stow/tree/v0.1.3
