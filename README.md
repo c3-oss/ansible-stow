@@ -1,22 +1,23 @@
-[![Tests][workflows-shield]][workflows-url]
+[![Tests][tests-shield]][tests-url]
 [![GitHub tag][tag-shield]][tag-url]
 
-# ansible-stow
+# `ansible-stow`
+
+> manage dotfiles with GNU Stow from an Ansible playbook
 
 <img src="logo.svg" height="270px" align="right"/>
 
-An Ansible module that interacts with [GNU Stow][stow] packages.
+Use [GNU Stow][stow] to link a package into a target directory, remove it or resolve conflicts from a playbook.
 
 [stow]: https://www.gnu.org/software/stow
 
-[workflows-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/ansible-stow/tests.yml?branch=master&label=tests&logo=github&style=for-the-badge
-[workflows-url]: https://github.com/c3-oss/ansible-stow/actions/workflows/tests.yml
+[tests-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/ansible-stow/tests.yml?label=tests&logo=github&style=flat-square
+[tests-url]: https://github.com/c3-oss/ansible-stow/actions/workflows/tests.yml
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/ansible-stow.svg?logo=git&logoColor=FFF&style=flat-square
+[tag-url]: https://github.com/c3-oss/ansible-stow/tags
 
-[tag-shield]: https://img.shields.io/github/tag/c3-oss/ansible-stow.svg?logo=git&logoColor=FFF&style=for-the-badge
-[tag-url]: https://github.com/c3-oss/ansible-stow/releases
 
-
-## Table of Contents
+## Table of contents
 
 - [Compatibility](#compatibility)
   - [Development](#development)
@@ -189,8 +190,8 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [me]: https://github.com/upsetbit
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 
 [kopimi]: https://kopimi.com
 
