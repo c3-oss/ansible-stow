@@ -2,7 +2,7 @@
 
 '''
      author : Caian R. Ertl <hi@caian.org>
-       code : github.com/caian-org/ansible-stow
+       code : github.com/c3-oss/ansible-stow
     project : ansible-stow
 description : An Ansible module that interacts with GNU Stow packages
     license : CC0 (Public Domain)
