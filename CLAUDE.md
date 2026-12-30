@@ -56,3 +56,10 @@ Tests run an Ansible playbook that exercises module states (present, absent, lat
 - PyLint minimum score: 9.0
 - Docstrings not required (disabled in .pylintrc)
 - Development requires Python >= 3.10; runtime supports Python 3.6+
+
+## Issues, pull requests and the board
+
+Use the [`project-board`](.agents/skills/project-board/SKILL.md) skill when work
+is asked for, found, started, blocked, handed over or finished. It has the
+format of issues and pull requests, the labels and the cards on the board named
+in `.github/board`. Merge only when the owner says so explicitly.
